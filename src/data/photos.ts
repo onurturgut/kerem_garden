@@ -1,0 +1,10 @@
+import evening from '@/assets/31.webp';
+import table from '@/assets/30.webp';
+import bridge from '@/assets/28.webp';
+import pond from '@/assets/27.webp';
+import fountain from '@/assets/26.webp';
+import night from '@/assets/25.webp';
+import entrance from '@/assets/290.jpg';
+export const photos=[{id:'photo1',name:'Bahçede bir kutlama',url:evening.src,category:'Düğün',status:'Yayınlandı',visible:true},{id:'photo2',name:'Gölet kenarında masa düzeni',url:table.src,category:'Dekorasyon',status:'Yayınlandı',visible:true},{id:'photo3',name:'Çiçeklerle süslü ahşap köprü',url:bridge.src,category:'Gündüz',status:'Yayınlandı',visible:true},{id:'photo4',name:'Botanik bahçe ve gölet',url:pond.src,category:'Mekan',status:'Yayınlandı',visible:true},{id:'photo5',name:'Güller ve gölet fıskiyesi',url:fountain.src,category:'Mekan',status:'Yayınlandı',visible:true},{id:'photo6',name:'Gece organizasyon alanı',url:night.src,category:'Gece',status:'Yayınlandı',visible:true},{id:'photo7',name:'Işıklandırılmış giriş köprüsü',url:entrance.src,category:'Gece',status:'Yayınlandı',visible:true}];
+export const heroPhoto=night.src;
+export const photoAt=(index:number)=>photos[index%photos.length]?.url ?? heroPhoto;
